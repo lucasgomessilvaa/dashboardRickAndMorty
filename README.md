@@ -1,71 +1,91 @@
-# Multiverse Dashboard
+Multiverse Dashboard
 
-Projeto acadêmico desenvolvido para explorar e apresentar informações do universo de Rick and Morty.
+Projeto acadêmico individual desenvolvido para consultar e apresentar informações do universo de Rick and Morty por meio de uma aplicação web.
 
-## Sobre o projeto
+Sobre o projeto
 
-O Multiverse Dashboard é uma aplicação web que utiliza dados da Rick and Morty API para exibir personagens e episódios da série.
+O Multiverse Dashboard é uma aplicação frontend que consome dados reais da Rick and Morty API para exibir informações sobre personagens e episódios da série.
 
-A aplicação possui uma interface interativa, com navegação entre páginas, pesquisa e filtros para facilitar a consulta das informações.
+A aplicação possui uma interface interativa, com navegação entre páginas, pesquisa, filtros e paginação para facilitar a consulta das informações.
 
-## Funcionalidades
+Funcionalidades
 
-### Personagens
-- Listagem de personagens.
-- Exibição de imagens e informações.
-- Pesquisa por nome.
-- Filtros por status, espécie e gênero.
-- Paginação dos resultados.
+Personagens
 
-### Episódios
-- Listagem de episódios.
-- Pesquisa pelo nome.
-- Exibição do código do episódio.
-- Informações sobre temporada, data de exibição e personagens.
+* Listagem de personagens obtidos diretamente da API.
+* Exibição de imagens e informações dos personagens.
+* Pesquisa por nome.
+* Filtros por status, espécie e gênero.
+* Paginação dos resultados.
 
-## Tecnologias utilizadas
+Episódios
 
-- React
-- JavaScript
-- Vite
-- CSS
-- Rick and Morty API
+* Listagem de episódios obtidos diretamente da API.
+* Pesquisa pelo nome.
+* Exibição do código do episódio.
+* Informações sobre temporada, data de exibição e personagens.
+* Paginação dos resultados.
 
-## Como executar o projeto
+Tecnologias utilizadas
 
-1. Clone o repositório:
+* React 19.3.1
+* JavaScript
+* Vite 8.4.4
+* CSS
+* Node.js 26.14.0
+* npm 11.21.3
+* Rick and Morty API
 
-   ```bash
-   git clone URL_DO_REPOSITORIO
-   ```
+Requisitos para execução
 
-2. Entre na pasta do projeto:
+Para executar o projeto, é necessário possuir:
 
-   ```bash
-   cd dashboardRickAndMorty
-   ```
+* Windows 10 ou Windows 11.
+* Git instalado.
+* Node.js versão 26.14.0.
+* npm versão 11.21.3.
+* Conexão com a internet.
 
-3. Instale as dependências:
+Como obter e executar o projeto
 
-   ```bash
-   npm install
-   ```
+1. Clonar o repositório
 
-4. Inicie a aplicação:
+Abra o terminal e execute:
 
-   ```bash
-   npm run dev
-   ```
+git clone https://github.com/lucasgomessilvaa/dashboardRickAndMorty.git
 
-5. Acesse o endereço informado no terminal.
+2. Entrar na pasta do projeto
 
-## API utilizada
+cd dashboardRickAndMorty
 
-Rick and Morty API:
+3. Instalar as dependências
 
-https://rickandmortyapi.com/
+npm install
 
-## Autor
+4. Iniciar a aplicação
+
+npm run dev
+
+5. Acessar a aplicação
+
+Após iniciar o servidor, abra o navegador e acesse:
+
+http://localhost:5173
+
+A aplicação ficará disponível enquanto o servidor de desenvolvimento estiver em execução no terminal.
+
+API utilizada
+
+O projeto utiliza a Rick and Morty API, uma API pública que fornece informações sobre personagens e episódios da série.
+
+* Documentação oficial: https://rickandmortyapi.com/documentation
+* Endpoint de personagens: https://rickandmortyapi.com/api/character
+* Endpoint de episódios: https://rickandmortyapi.com/api/episode
+
+Importante: é necessária uma conexão ativa com a internet para consultar os dados disponibilizados pela API.
+
+Autor
 
 Lucas Henrique Gomes da Silva
+
 Matrícula: 01809284
