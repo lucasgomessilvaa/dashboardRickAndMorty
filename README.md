@@ -67,4 +67,4 @@ https://rickandmortyapi.com/
 
 ## Autor
 
-Projeto acadêmico individual.
+Lucas Henrique Gomes da Silva
